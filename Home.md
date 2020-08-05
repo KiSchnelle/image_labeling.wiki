@@ -16,4 +16,4 @@ The number of labels is in theory unlimted, though at some point it will probabl
 
 ### Start the GUI
 To start the gui just run the script. The startup will look like this:
-
+[[images/start.png]]
